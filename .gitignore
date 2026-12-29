@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Audio recordings
+*.wav
+*.mp3
+
+# Generated transcript
+live_transcript.txt
+
+# Virtual environment
+venv/
